@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+dataset/raw/*.csv
+dataset/raw/*.zip
+dataset/processed/*.csv
+models/*.joblib
+artifacts/*.csv
+artifacts/*.json
+artifacts/figures/*.png
+*.log
+
+# Local datasets
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+# Trained model binaries
+models/*.joblib
+models/*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Sensitive individual error records
+artifacts/error_cases.csv

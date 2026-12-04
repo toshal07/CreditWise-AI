@@ -1,0 +1,49 @@
+{
+  "model_name": "Stacking",
+  "model_version": "20261203T182446Z",
+  "training_date": "2026-12-03T18:24:46.971073+00:00",
+  "feature_names": [
+    "AMT_INCOME_TOTAL",
+    "AMT_CREDIT",
+    "AMT_ANNUITY",
+    "AMT_GOODS_PRICE",
+    "DAYS_BIRTH",
+    "DAYS_EMPLOYED",
+    "CNT_CHILDREN",
+    "CNT_FAM_MEMBERS",
+    "REGION_RATING_CLIENT",
+    "DAYS_REGISTRATION",
+    "EXT_SOURCE_1",
+    "EXT_SOURCE_2",
+    "EXT_SOURCE_3",
+    "NAME_EDUCATION_TYPE",
+    "NAME_INCOME_TYPE",
+    "OCCUPATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY"
+  ],
+  "target": "TARGET=1: recorded payment difficulties",
+  "dataset": "Home Credit Default Risk / application_train.csv",
+  "random_state": 42,
+  "threshold": 0.11,
+  "metrics": {
+    "accuracy": 0.7786666666666666,
+    "precision": 0.1831831831831832,
+    "recall": 0.5041322314049587,
+    "f1": 0.2687224669603524,
+    "roc_auc": 0.7294197496089512,
+    "pr_auc": 0.1995070439113679
+  },
+  "sample_records": 20000,
+  "split_sizes": {
+    "train": 14000,
+    "validation": 3000,
+    "test": 3000
+  },
+  "sklearn_version": "1.9.1",
+  "python_version": "3.14.0",
+  "selection": "Highest validation average precision; validation F1 threshold; training-only fitted pipeline retained.",
+  "calibration": "Probabilities have not been independently calibrated."
+}
